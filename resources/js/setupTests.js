@@ -1,0 +1,1 @@
+// Mock the Axios instance used throughout the app\njest.mock('./api/axios', () => ({\n  get: jest.fn(),\n  post: jest.fn(),\n  put: jest.fn(),\n  delete: jest.fn(),\n}));\n\n// Optional: add any global test utilities here\n
